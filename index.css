@@ -159,7 +159,6 @@ body::-webkit-scrollbar {
 .container {
   margin: 0 auto;
 }
-
 header {
   height: 100vh;
   background-image:
@@ -171,7 +170,6 @@ header {
     url("./images/salman-sidheek-iW79tgCbiMs-unsplash.jpg");
   background-size: cover;
 }
-
 header nav {
   display: flex;
   justify-content: space-between;
@@ -184,13 +182,11 @@ header nav {
   background-color: #f0ffff;
   border-bottom: 1px solid black;
 }
-
 header nav img {
   height: 5rem;
   width: 5rem;
   margin-left: 3rem;
 }
-
 header nav a {
   color: #ffd700;
   text-decoration: none;
@@ -201,11 +197,9 @@ header nav a {
   -webkit-text-stroke: 1px black;
   paint-order: stroke fill;
 }
-
 header div {
   padding-top: 5rem;
 }
-
 header div h1 {
   font-size: 4.8rem;
   font-weight: bold;
@@ -213,13 +207,11 @@ header div h1 {
   padding-top: 10%;
   padding-left: 2rem;
 }
-
 header div p {
   font-size: 1.8rem;
   padding-top: 1%;
   padding-left: 2%;
 }
-
 .ctaBtn {
   border-radius: 5px;
   border: none;
@@ -234,7 +226,6 @@ header div p {
   -webkit-text-stroke: 1px black;
   paint-order: stroke fill;
 }
-
 .ctaBtn2 {
   border-radius: 5px;
   border: none;
@@ -260,13 +251,13 @@ header div p {
 .btn-mid a {
   color: #000000;
 }
+
 /* SECTION TOP */
 
 .top-section {
   background: #f0ffff;
   height: 100vh;
 }
-
 .content {
   display: flex;
   align-items: center;
@@ -274,7 +265,6 @@ header div p {
   padding: 3%;
   padding-top: 10%;
 }
-
 .libImg {
   width: 40%;
   height: 50%h;
@@ -292,7 +282,6 @@ header div p {
   font-size: 1.8rem;
   line-height: 1.5;
 }
-
 .hidden-section {
   opacity: 0;
   transform: translateY(8rem);
@@ -304,18 +293,11 @@ header div p {
   background-color: #ffd700;
   height: 100vh;
 }
-
 .content2 {
   display: flex;
   align-items: center;
   padding: 7% 10% 0 0;
 }
-
-.libImg2 {
-  width: 40%;
-  height: 50vh;
-}
-
 .content2 div {
   padding: 15%;
 }
